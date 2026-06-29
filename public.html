@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="17시 42분의 미나 에피소드 1 공개용 세로 스크롤 웹툰">
+  <meta name="theme-color" content="#0b0d12">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="17시 42분의 미나 - Episode 1">
+  <meta property="og:description" content="54개 패널로 구성된 세로 스크롤 웹툰 에피소드 1">
+  <meta property="og:image" content="key_visual.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>17시 42분의 미나 - Episode 1</title>
+  <style>
+    :root {
+      --page-bg: #0b0d12;
+      --strip-bg: #050608;
+      --header-bg: rgba(11, 13, 18, 0.92);
+      --text: #f5f1e8;
+      --muted: #aab1bf;
+      --divider: #222735;
+      --reader-width: 720px;
+      --shell-width: 1120px;
+      --accent: #d7e0ff;
+      --accent-strong: #ffffff;
+      --cover-scrim: rgba(5, 6, 8, 0.58);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--page-bg);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100%;
+      color: var(--text);
+      background: var(--page-bg);
+      font-family: system-ui, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .skip-link {
+      position: fixed;
+      left: 16px;
+      top: 16px;
+      z-index: 20;
+      transform: translateY(-160%);
+      padding: 10px 14px;
+      border: 1px solid var(--divider);
+      border-radius: 999px;
+      color: var(--page-bg);
+      background: var(--accent-strong);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 160ms ease;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .release-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--divider);
+      background: var(--header-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .release-nav__inner {
+      width: min(100%, var(--shell-width));
+      margin: 0 auto;
+      min-height: 56px;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      min-width: 0;
+      font-size: 15px;
+      line-height: 1.35;
+      font-weight: 800;
+      letter-spacing: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 0 0 auto;
+    }
+
+    .nav-link,
+    .primary-link {
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-size: 13px;
+      line-height: 1;
+      font-weight: 700;
+      letter-spacing: 0;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-link {
+      padding: 0 12px;
+      color: var(--muted);
+      border: 1px solid transparent;
+    }
+
+    .nav-link:focus,
+    .primary-link:focus {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+      border-color: var(--divider);
+    }
+
+    .primary-link {
+      padding: 0 16px;
+      color: var(--page-bg);
+      background: var(--accent-strong);
+      border: 1px solid var(--accent-strong);
+    }
+
+    .primary-link:hover {
+      transform: translateY(-1px);
+    }
+
+    .primary-link:active {
+      transform: translateY(1px);
+    }
+
+    .hero {
+      min-height: 86dvh;
+      display: grid;
+      align-items: end;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border-bottom: 1px solid var(--divider);
+      background:
+        linear-gradient(180deg, rgba(11, 13, 18, 0.12), var(--cover-scrim) 62%, var(--page-bg)),
+        url("key_visual.png") center 24% / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      z-index: -1;
+      height: 35%;
+      background: linear-gradient(180deg, transparent, var(--page-bg));
+      pointer-events: none;
+    }
+
+    .hero__inner {
+      width: min(100%, var(--shell-width));
+      margin: 0 auto;
+      padding: clamp(96px, 16vh, 168px) 16px 56px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .kicker {
+      margin: 0;
+      color: var(--accent);
+      font-size: 13px;
+      line-height: 1.4;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      color: var(--text);
+      font-size: clamp(44px, 11vw, 112px);
+      line-height: 0.96;
+      font-weight: 900;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+
+    .release-meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+      max-width: 58ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .reader-shell {
+      max-width: var(--reader-width);
+      margin: 0 auto;
+      background: var(--strip-bg);
+      box-shadow: 0 0 0 1px var(--divider);
+    }
+
+    .reader-head {
+      padding: 18px 16px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--divider);
+      font-size: 13px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .panel {
+      margin: 0;
+      line-height: 0;
+      background: var(--strip-bg);
+    }
+
+    .panel img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      background: #11151d;
+    }
+
+    .release-footer {
+      max-width: var(--reader-width);
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+      color: var(--muted);
+      border-top: 1px solid var(--divider);
+      font-size: 12px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .release-nav__inner {
+        min-height: 52px;
+      }
+
+      .nav-actions {
+        gap: 6px;
+      }
+
+      .nav-link {
+        display: none;
+      }
+
+      .primary-link {
+        min-height: 34px;
+        padding: 0 12px;
+      }
+
+      .hero {
+        min-height: 82dvh;
+        background-position: center top;
+      }
+
+      .hero__inner {
+        padding-bottom: 40px;
+      }
+
+      .release-meta {
+        font-size: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .skip-link,
+      .primary-link {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#viewer">본문 바로가기</a>
+  <nav class="release-nav" aria-label="공개용 뷰어 탐색">
+    <div class="release-nav__inner">
+      <div class="brand">17시 42분의 미나</div>
+      <div class="nav-actions">
+        <a class="nav-link" href="index.html">기본 뷰어</a>
+        <a class="primary-link" href="#viewer">바로 읽기</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="kicker">EPISODE 1 · 54 PANELS</p>
+      <h1>17시 42분의 미나</h1>
+      <p class="release-meta">공개 공유용 세로 스크롤 에피소드 페이지입니다. 모든 컷은 완성 PNG 패널 그대로 표시됩니다.</p>
+      <div class="hero-actions" aria-label="읽기 동작">
+        <a class="primary-link" href="#viewer">에피소드 보기</a>
+        <a class="nav-link" href="index.html">간단 뷰어 열기</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="viewer" class="reader-shell" aria-label="17시 42분의 미나 에피소드 1">
+    <div class="reader-head">Episode 1 · 54 panels</div>
+    <figure class="panel"><img src="panels/panel_001.png" alt="17시 42분의 미나 에피소드 1 패널 001" width="1024" height="1536" fetchpriority="high" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_002.png" alt="17시 42분의 미나 에피소드 1 패널 002" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_003.png" alt="17시 42분의 미나 에피소드 1 패널 003" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_004.png" alt="17시 42분의 미나 에피소드 1 패널 004" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_005.png" alt="17시 42분의 미나 에피소드 1 패널 005" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_006.png" alt="17시 42분의 미나 에피소드 1 패널 006" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_007.png" alt="17시 42분의 미나 에피소드 1 패널 007" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_008.png" alt="17시 42분의 미나 에피소드 1 패널 008" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_009.png" alt="17시 42분의 미나 에피소드 1 패널 009" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_010.png" alt="17시 42분의 미나 에피소드 1 패널 010" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_011.png" alt="17시 42분의 미나 에피소드 1 패널 011" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_012.png" alt="17시 42분의 미나 에피소드 1 패널 012" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_013.png" alt="17시 42분의 미나 에피소드 1 패널 013" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_014.png" alt="17시 42분의 미나 에피소드 1 패널 014" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_015.png" alt="17시 42분의 미나 에피소드 1 패널 015" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_016.png" alt="17시 42분의 미나 에피소드 1 패널 016" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_017.png" alt="17시 42분의 미나 에피소드 1 패널 017" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_018.png" alt="17시 42분의 미나 에피소드 1 패널 018" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_019.png" alt="17시 42분의 미나 에피소드 1 패널 019" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_020.png" alt="17시 42분의 미나 에피소드 1 패널 020" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_021.png" alt="17시 42분의 미나 에피소드 1 패널 021" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_022.png" alt="17시 42분의 미나 에피소드 1 패널 022" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_023.png" alt="17시 42분의 미나 에피소드 1 패널 023" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_024.png" alt="17시 42분의 미나 에피소드 1 패널 024" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_025.png" alt="17시 42분의 미나 에피소드 1 패널 025" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_026.png" alt="17시 42분의 미나 에피소드 1 패널 026" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_027.png" alt="17시 42분의 미나 에피소드 1 패널 027" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_028.png" alt="17시 42분의 미나 에피소드 1 패널 028" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_029.png" alt="17시 42분의 미나 에피소드 1 패널 029" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_030.png" alt="17시 42분의 미나 에피소드 1 패널 030" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_031.png" alt="17시 42분의 미나 에피소드 1 패널 031" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_032.png" alt="17시 42분의 미나 에피소드 1 패널 032" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_033.png" alt="17시 42분의 미나 에피소드 1 패널 033" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_034.png" alt="17시 42분의 미나 에피소드 1 패널 034" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_035.png" alt="17시 42분의 미나 에피소드 1 패널 035" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_036.png" alt="17시 42분의 미나 에피소드 1 패널 036" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_037.png" alt="17시 42분의 미나 에피소드 1 패널 037" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_038.png" alt="17시 42분의 미나 에피소드 1 패널 038" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_039.png" alt="17시 42분의 미나 에피소드 1 패널 039" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_040.png" alt="17시 42분의 미나 에피소드 1 패널 040" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_041.png" alt="17시 42분의 미나 에피소드 1 패널 041" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_042.png" alt="17시 42분의 미나 에피소드 1 패널 042" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_043.png" alt="17시 42분의 미나 에피소드 1 패널 043" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_044.png" alt="17시 42분의 미나 에피소드 1 패널 044" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_045.png" alt="17시 42분의 미나 에피소드 1 패널 045" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_046.png" alt="17시 42분의 미나 에피소드 1 패널 046" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_047.png" alt="17시 42분의 미나 에피소드 1 패널 047" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_048.png" alt="17시 42분의 미나 에피소드 1 패널 048" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_049.png" alt="17시 42분의 미나 에피소드 1 패널 049" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_050.png" alt="17시 42분의 미나 에피소드 1 패널 050" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_051.png" alt="17시 42분의 미나 에피소드 1 패널 051" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_052.png" alt="17시 42분의 미나 에피소드 1 패널 052" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_053.png" alt="17시 42분의 미나 에피소드 1 패널 053" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+    <figure class="panel"><img src="panels/panel_054.png" alt="17시 42분의 미나 에피소드 1 패널 054" width="1024" height="1536" loading="lazy" decoding="async"></figure>
+  </main>
+
+  <footer class="release-footer">
+    <p>17시 42분의 미나 · Episode 1 · 54 panels</p>
+  </footer>
+</body>
+</html>

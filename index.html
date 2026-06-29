@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="17시 42분의 미나 에피소드 1 세로 스크롤 웹툰">
+  <title>17시 42분의 미나 - ep01</title>
+  <style>
+    :root {
+      --page-bg: #0b0d12;
+      --strip-bg: #050608;
+      --header-bg: rgba(11, 13, 18, 0.92);
+      --text: #f5f1e8;
+      --muted: #aab1bf;
+      --divider: #222735;
+      --max-reader-width: 720px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: var(--page-bg); }
+    body { color: var(--text); font-family: system-ui, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; -webkit-text-size-adjust: 100%; }
+    .viewer-head { position: sticky; top: 0; z-index: 10; padding: 12px 16px; background: var(--header-bg); border-bottom: 1px solid var(--divider); backdrop-filter: blur(8px); }
+    .viewer-head-inner { max-width: var(--max-reader-width); margin: 0 auto; display: flex; align-items: center; justify-content: center; min-width: 0; }
+    h1 { margin: 0; font-size: 16px; line-height: 1.35; font-weight: 700; letter-spacing: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    main { max-width: var(--max-reader-width); margin: 0 auto; background: var(--strip-bg); }
+    .panel { margin: 0; line-height: 0; background: var(--strip-bg); }
+    .panel img { display: block; width: 100%; height: auto; margin: 0; background: #11151d; }
+    .missing { line-height: 1.5; color: #ffd7d7; background: #2a1115; border: 1px solid #7b1e2b; padding: 48px 16px; font-size: 14px; text-align: center; }
+    footer { max-width: var(--max-reader-width); margin: 0 auto; padding: 20px 16px 44px; color: var(--muted); font-size: 12px; text-align: center; border-top: 1px solid var(--divider); }
+  </style>
+</head>
+<body>
+  <header class="viewer-head"><div class="viewer-head-inner"><h1>17시 42분의 미나</h1></div></header>
+  <main id="strip" aria-label="17시 42분의 미나 ep01"></main>
+  <footer>ep01 · 54 panels</footer>
+  <script>
+    const PANELS = [
+    { src: 'panels/panel_001.png', alt: '17시 42분의 미나 ep01 panel 001' },
+    { src: 'panels/panel_002.png', alt: '17시 42분의 미나 ep01 panel 002' },
+    { src: 'panels/panel_003.png', alt: '17시 42분의 미나 ep01 panel 003' },
+    { src: 'panels/panel_004.png', alt: '17시 42분의 미나 ep01 panel 004' },
+    { src: 'panels/panel_005.png', alt: '17시 42분의 미나 ep01 panel 005' },
+    { src: 'panels/panel_006.png', alt: '17시 42분의 미나 ep01 panel 006' },
+    { src: 'panels/panel_007.png', alt: '17시 42분의 미나 ep01 panel 007' },
+    { src: 'panels/panel_008.png', alt: '17시 42분의 미나 ep01 panel 008' },
+    { src: 'panels/panel_009.png', alt: '17시 42분의 미나 ep01 panel 009' },
+    { src: 'panels/panel_010.png', alt: '17시 42분의 미나 ep01 panel 010' },
+    { src: 'panels/panel_011.png', alt: '17시 42분의 미나 ep01 panel 011' },
+    { src: 'panels/panel_012.png', alt: '17시 42분의 미나 ep01 panel 012' },
+    { src: 'panels/panel_013.png', alt: '17시 42분의 미나 ep01 panel 013' },
+    { src: 'panels/panel_014.png', alt: '17시 42분의 미나 ep01 panel 014' },
+    { src: 'panels/panel_015.png', alt: '17시 42분의 미나 ep01 panel 015' },
+    { src: 'panels/panel_016.png', alt: '17시 42분의 미나 ep01 panel 016' },
+    { src: 'panels/panel_017.png', alt: '17시 42분의 미나 ep01 panel 017' },
+    { src: 'panels/panel_018.png', alt: '17시 42분의 미나 ep01 panel 018' },
+    { src: 'panels/panel_019.png', alt: '17시 42분의 미나 ep01 panel 019' },
+    { src: 'panels/panel_020.png', alt: '17시 42분의 미나 ep01 panel 020' },
+    { src: 'panels/panel_021.png', alt: '17시 42분의 미나 ep01 panel 021' },
+    { src: 'panels/panel_022.png', alt: '17시 42분의 미나 ep01 panel 022' },
+    { src: 'panels/panel_023.png', alt: '17시 42분의 미나 ep01 panel 023' },
+    { src: 'panels/panel_024.png', alt: '17시 42분의 미나 ep01 panel 024' },
+    { src: 'panels/panel_025.png', alt: '17시 42분의 미나 ep01 panel 025' },
+    { src: 'panels/panel_026.png', alt: '17시 42분의 미나 ep01 panel 026' },
+    { src: 'panels/panel_027.png', alt: '17시 42분의 미나 ep01 panel 027' },
+    { src: 'panels/panel_028.png', alt: '17시 42분의 미나 ep01 panel 028' },
+    { src: 'panels/panel_029.png', alt: '17시 42분의 미나 ep01 panel 029' },
+    { src: 'panels/panel_030.png', alt: '17시 42분의 미나 ep01 panel 030' },
+    { src: 'panels/panel_031.png', alt: '17시 42분의 미나 ep01 panel 031' },
+    { src: 'panels/panel_032.png', alt: '17시 42분의 미나 ep01 panel 032' },
+    { src: 'panels/panel_033.png', alt: '17시 42분의 미나 ep01 panel 033' },
+    { src: 'panels/panel_034.png', alt: '17시 42분의 미나 ep01 panel 034' },
+    { src: 'panels/panel_035.png', alt: '17시 42분의 미나 ep01 panel 035' },
+    { src: 'panels/panel_036.png', alt: '17시 42분의 미나 ep01 panel 036' },
+    { src: 'panels/panel_037.png', alt: '17시 42분의 미나 ep01 panel 037' },
+    { src: 'panels/panel_038.png', alt: '17시 42분의 미나 ep01 panel 038' },
+    { src: 'panels/panel_039.png', alt: '17시 42분의 미나 ep01 panel 039' },
+    { src: 'panels/panel_040.png', alt: '17시 42분의 미나 ep01 panel 040' },
+    { src: 'panels/panel_041.png', alt: '17시 42분의 미나 ep01 panel 041' },
+    { src: 'panels/panel_042.png', alt: '17시 42분의 미나 ep01 panel 042' },
+    { src: 'panels/panel_043.png', alt: '17시 42분의 미나 ep01 panel 043' },
+    { src: 'panels/panel_044.png', alt: '17시 42분의 미나 ep01 panel 044' },
+    { src: 'panels/panel_045.png', alt: '17시 42분의 미나 ep01 panel 045' },
+    { src: 'panels/panel_046.png', alt: '17시 42분의 미나 ep01 panel 046' },
+    { src: 'panels/panel_047.png', alt: '17시 42분의 미나 ep01 panel 047' },
+    { src: 'panels/panel_048.png', alt: '17시 42분의 미나 ep01 panel 048' },
+    { src: 'panels/panel_049.png', alt: '17시 42분의 미나 ep01 panel 049' },
+    { src: 'panels/panel_050.png', alt: '17시 42분의 미나 ep01 panel 050' },
+    { src: 'panels/panel_051.png', alt: '17시 42분의 미나 ep01 panel 051' },
+    { src: 'panels/panel_052.png', alt: '17시 42분의 미나 ep01 panel 052' },
+    { src: 'panels/panel_053.png', alt: '17시 42분의 미나 ep01 panel 053' },
+    { src: 'panels/panel_054.png', alt: '17시 42분의 미나 ep01 panel 054' }
+    ];
+    const strip = document.getElementById('strip');
+    for (const panel of PANELS) {
+      const figure = document.createElement('figure');
+      figure.className = 'panel';
+      const img = document.createElement('img');
+      img.src = panel.src;
+      img.alt = panel.alt;
+      img.loading = 'eager';
+      img.decoding = 'async';
+      img.width = 1024;
+      img.height = 1536;
+      img.onerror = () => {
+        const fallback = document.createElement('div');
+        fallback.className = 'missing';
+        fallback.textContent = 'Missing panel image: ' + panel.src;
+        img.replaceWith(fallback);
+      };
+      figure.appendChild(img);
+      strip.appendChild(figure);
+    }
+  </script>
+</body>
+</html>
